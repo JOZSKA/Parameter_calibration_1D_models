@@ -39,9 +39,9 @@ calibration_init = cm.calibrate_model(length_period = length_of_data, obs_types 
 
 optimal_parameter_values = {}
 
+par = 0
+
 for parameter in perturbed_parameters_listed:
-    
-    par=0
 
     for member in range(1,n_ens_members+1): 
     
